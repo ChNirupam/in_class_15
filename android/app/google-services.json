@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1065216595163",
+    "project_id": "inventory-management-app-b4c99",
+    "storage_bucket": "inventory-management-app-b4c99.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1065216595163:android:26c1e460fb77e03b5428fe",
+        "android_client_info": {
+          "package_name": "com.example.inventory_management_app_"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyALdjqWet5F46Vi1AGhYrNqUoZorCfZYJM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
